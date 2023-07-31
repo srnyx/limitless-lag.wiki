@@ -3,7 +3,7 @@
 | Command           | Description                                      | Permission             |
 |:------------------|:-------------------------------------------------|:-----------------------|
 | `/lagreload`      | Reloads the plugin                               | `limitlesslag.reload`  |
-| `/lag [<player>]` | Toggles lag for yourself or the specified player | `limitlesslag.command` |
+| `/lag [player]` | Toggles lag for yourself or the specified player | `limitlesslag.command` |
 
 # Permissions
 
